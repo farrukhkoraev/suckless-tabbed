@@ -4,7 +4,7 @@ NAME = tabbed
 VERSION = 0.9
 
 # paths
-PREFIX = /usr/local
+PREFIX = /home/farrukh/.local
 MANPREFIX = ${PREFIX}/share/man
 DOCPREFIX = ${PREFIX}/share/doc/${NAME}
 
